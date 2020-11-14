@@ -3,7 +3,7 @@ Failing to follow these guidelines will prevent your pull request to be approved
 ## Packaging
 
 * Keep all subprojects inside the same Visual Studio Solution
-* Don't use <PostBuildEvent> in csproj files, but use <Target Name="AfterBuild"> if post action in needed. The advantage is that the actions are defined in a structured way (e.g. <Copy>, <Move>, <Delete>) so cleaner and no risk of end-of-line issues.
+* Don't use `<PostBuildEvent>` in csproj files, but use `<Target Name="AfterBuild">` if post action in needed. The advantage is that the actions are defined in a structured way (e.g. `<Copy>`, `<Move>`, `<Delete>`) so cleaner and no risk of end-of-line issues.
 * Make sure dependencies are correct, any projects inside the solution would rebuild its dependencies if they have been touched.
 * Keep all DLLs in 'Runtime\dll' subdirectory
   * Don't copy the DLL in each project. Reference directly the one in Runtime\dll

@@ -13,12 +13,13 @@ Up | | Scroll speed +0.5
 Down | | Scroll speed -0.5
 Shift+Up | | BGM Adjust +10ms **(add Control key for +1ms)**
 Shift+Down | | BGM Adjust -10ms  **(add Control key for -1ms)**
-Left | | Input Adjust time Drums -1ms **(add Control key for -10ms)**
-Right | | Input Adjust time Drums +1ms **(add Control key for +10ms)**
-Shift+Left | | Input Adjust time Guitar -1ms **(add Control key for -10ms)**
-Shift+Right | | Input Adjust time Guitar +1ms **(add Control key for +10ms)**
-Alt+Left | | Input Adjust time Bass -1ms **(add Control key for -10ms)**
-Alt+Right | | Input Adjust time Bass +1ms **(add Control key for +10ms)**PageUp | | Move judgement line up
+Left | | Input Adjust time Drums -10ms **(add Control key for -1ms)**
+Right | | Input Adjust time Drums +10ms **(add Control key for +1ms)**
+Shift+Left | | Input Adjust time Guitar -10ms **(add Control key for -1ms)**
+Shift+Right | | Input Adjust time Guitar +10ms **(add Control key for +1ms)**
+Alt+Left | | Input Adjust time Bass -10ms **(add Control key for -1ms)**
+Alt+Right | | Input Adjust time Bass +10ms **(add Control key for +1ms)**
+PageUp | | Move judgement line up
 PageDown | | Move judgement line down
 Numpad 8 (↑) | | Move top shutter up
 Numpad 2 (↓) | | Move top shutter down

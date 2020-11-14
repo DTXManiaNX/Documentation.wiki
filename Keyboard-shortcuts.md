@@ -13,8 +13,6 @@ Up | | Scroll speed +0.5
 Down | | Scroll speed -0.5
 Shift+Up | | BGM Adjust +10ms **(add Control key for +1ms)**
 Shift+Down | | BGM Adjust -10ms  **(add Control key for -1ms)**
-Left | | Input Adjust time -1ms **(add Control key for -10ms)**
-Right | | Input Adjust time +1ms **(add Control key for +10ms)**
 Left | | Input Adjust time Drums -1ms **(add Control key for -10ms)**
 Right | | Input Adjust time Drums +1ms **(add Control key for +10ms)**
 Shift+Left | | Input Adjust time Guitar -1ms **(add Control key for -10ms)**

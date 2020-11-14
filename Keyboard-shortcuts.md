@@ -25,7 +25,7 @@ Numpad 8 (↑) | | Move top shutter up
 Numpad 2 (↓) | | Move top shutter down
 Numpad 4 (←) | | Move bottom shutter up
 Numpad 6 (→) | | Move bottom shutter down
-| | System/Skip Forward | Skip forward by 5s (time interval is configurable, score will not be saved)
-| | System/Skip Backward | Skip backward by 5s (time interval is configurable, score will not be saved)
+| | System/Skip Forward | Skip forward by 5s (time interval is configurable)
+| | System/Skip Backward | Skip backward by 5s (time interval is configurable)
 | | System/Loop Create | Add Begin or End marker to create a loop
 | | System/Loop Delete | Delete the current loop

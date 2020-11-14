@@ -11,10 +11,10 @@ F7 | | INACTIVE (was used to display/hide graph)
 F11 | System/Help | Display/hide Debug info panel
 Up | | Scroll speed +0.5
 Down | | Scroll speed -0.5
-Shift+Up | | BGM Adjust +10 (add Control key for +1)
-Shift+Down | | BGM Adjust -10  (add Control key for -1)
-Left | | Input Adjust time -1ms (add Control key for -10ms)
-Right | | Input Adjust time +1ms (add Control key for +10ms)
+Shift+Up | | BGM Adjust +10 **(add Control key for +1)**
+Shift+Down | | BGM Adjust -10  **(add Control key for -1)**
+Left | | Input Adjust time -1ms **(add Control key for -10ms)**
+Right | | Input Adjust time +1ms **(add Control key for +10ms)**
 PageUp | | Move judgement line up
 PageDown | | Move judgement line down
 Numpad 8 (↑) | | Move top shutter up

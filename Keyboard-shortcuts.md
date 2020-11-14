@@ -1,6 +1,6 @@
 ## In game
 
-Key | Configurable | Action
+Key | Configuration | Action
 --- | --- | ---
 Pause | System/Pause | Pause
 Escape | | Exit song

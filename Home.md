@@ -17,6 +17,9 @@
 
 # List of pages
 
+[[Keyboard shortcuts]]
+
 [[Coding Guidelines]]
+
 [[Future evolutions]]
 

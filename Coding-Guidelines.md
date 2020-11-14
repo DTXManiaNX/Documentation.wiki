@@ -1,5 +1,3 @@
-# Coding guidelines
-
 Failing to follow these guidelines will prevent your pull request to be approved and merged.
 
 ## Packaging

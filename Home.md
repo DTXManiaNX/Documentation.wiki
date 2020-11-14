@@ -1,12 +1,3 @@
-- [Objectives of the fork](#objectives-of-the-fork)
-- [Coding guidelines](#coding-guidelines)
-  * [Packaging](#packaging)
-  * [Coding](#coding)
-- [Future evolutions](#future-evolutions)
-  * [SQLite](#sqlite)
-  * [More robust score keeping and online ranking](#more-robust-score-keeping-and-online-ranking)
-  * [More advanced skin capability](#more-advanced-skin-capability)
-
 # Objectives of the fork
 
 * Stability! No bug will be ignored, and this will always be priority number one.
